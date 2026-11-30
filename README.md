@@ -20,7 +20,7 @@ Frederica de Laguna · Smithsonian Contributions to Anthropology, Volume 7 (1972
 - **[内容索引.html](内容索引.html)** — 顶部两个标签页：
   - **内容索引**：246 条叙事 / 世界构建素材，按主题与部次筛选；每条有「中文原文」「English」两个按钮，分别跳到中／英全书的对应段落。
   - **全书目录**：三部 43 章 527 节的总目录，按部 → 章 → 节展开，每行都有「中文」「EN」可直接跳到对应位置。
-- **[圣伊莱亚斯山下_全书.zip](圣伊莱亚斯山下_全书.zip)** — 索引 + 中英两本全书 + 全部插图打包，可单独发给别人（解压后保持 `book/` 与 `images/` 的相对位置）。
+- **[圣伊莱亚斯山下_全书.zip](https://github.com/anarchy0316/saint-elias-archive/releases/download/v1.0/saint-elias-complete.zip)** — 索引 + 中英两本全书 + 全部插图打包（78 MB，因体积超过 GitHub Blob 接口上限，作为 Release 附件提供），可单独发给别人（解压后保持 `book/` 与 `images/` 的相对位置）。
 
 ## 目录结构
 
