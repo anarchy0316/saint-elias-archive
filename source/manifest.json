@@ -1,0 +1,236 @@
+{
+ "part2": {
+  "images": 78,
+  "chapters": [
+   {
+    "slug": "titlepage001",
+    "title": "titlepage001",
+    "chars": 187,
+    "file": "titlepage001.md"
+   },
+   {
+    "slug": "preface001",
+    "title": "SERIAL PUBLICATIONS OF THE SMITHSONIAN INSTITUTION",
+    "chars": 1787,
+    "file": "preface001.md"
+   },
+   {
+    "slug": "titlepage002",
+    "title": "titlepage002",
+    "chars": 226,
+    "file": "titlepage002.md"
+   },
+   {
+    "slug": "publication",
+    "title": "publication",
+    "chars": 442,
+    "file": "publication.md"
+   },
+   {
+    "slug": "toc",
+    "title": "Contents",
+    "chars": 7574,
+    "file": "toc.md"
+   },
+   {
+    "slug": "chapter001",
+    "title": "Recreation and Art: Games and Music",
+    "chars": 129381,
+    "file": "chapter001.md"
+   },
+   {
+    "slug": "chapter001_01",
+    "title": "War and Peace",
+    "chars": 130908,
+    "file": "chapter001_01.md"
+   },
+   {
+    "slug": "chapter001_02",
+    "title": "The Potlatch",
+    "chars": 242708,
+    "file": "chapter001_02.md"
+   },
+   {
+    "slug": "chapter001_03",
+    "title": "Cures, Medicines, and Amulets",
+    "chars": 70233,
+    "file": "chapter001_03.md"
+   },
+   {
+    "slug": "chapter001_04",
+    "title": "Shamanism",
+    "chars": 171990,
+    "file": "chapter001_04.md"
+   },
+   {
+    "slug": "chapter001_04a",
+    "title": "STORIES ABOUT SHAMANS",
+    "chars": 117676,
+    "file": "chapter001_04a.md"
+   },
+   {
+    "slug": "chapter001_05",
+    "title": "Witches and Land Otter Men",
+    "chars": 147190,
+    "file": "chapter001_05.md"
+   },
+   {
+    "slug": "chapter001_06",
+    "title": "The Tlingit Individual",
+    "chars": 175717,
+    "file": "chapter001_06.md"
+   },
+   {
+    "slug": "chapter001_07",
+    "title": "Man and the Forces of Nature",
+    "chars": 237127,
+    "file": "chapter001_07.md"
+   },
+   {
+    "slug": "chapter001_08",
+    "title": "Myths and Tales",
+    "chars": 111662,
+    "file": "chapter001_08.md"
+   },
+   {
+    "slug": "chapter001_08a",
+    "title": "OTHER MYTHS AND TALES",
+    "chars": 206563,
+    "file": "chapter001_08a.md"
+   },
+   {
+    "slug": "bibliography",
+    "title": "Literature Cited",
+    "chars": 35697,
+    "file": "bibliography.md"
+   },
+   {
+    "slug": "footnotes",
+    "title": "footnotes",
+    "chars": 7853,
+    "file": "footnotes.md"
+   }
+  ],
+  "total_chars": 1794921
+ },
+ "part3": {
+  "images": 519,
+  "chapters": [
+   {
+    "slug": "titlepage001",
+    "title": "titlepage001",
+    "chars": 189,
+    "file": "titlepage001.md"
+   },
+   {
+    "slug": "preface001",
+    "title": "SERIAL PUBLICATIONS OF THE SMITHSONIAN INSTITUTION",
+    "chars": 1787,
+    "file": "preface001.md"
+   },
+   {
+    "slug": "titlepage002",
+    "title": "titlepage002",
+    "chars": 228,
+    "file": "titlepage002.md"
+   },
+   {
+    "slug": "publication",
+    "title": "publication",
+    "chars": 440,
+    "file": "publication.md"
+   },
+   {
+    "slug": "toc",
+    "title": "Appendix",
+    "chars": 10284,
+    "file": "toc.md"
+   },
+   {
+    "slug": "plates001",
+    "title": "Plates",
+    "chars": 11110,
+    "file": "plates001.md"
+   },
+   {
+    "slug": "plates002",
+    "title": "plates002",
+    "chars": 117235,
+    "file": "plates002.md"
+   },
+   {
+    "slug": "appendix001",
+    "title": "Appendix",
+    "chars": 13029,
+    "file": "appendix001.md"
+   },
+   {
+    "slug": "appendix001_01",
+    "title": "Sib Potlatch Songs",
+    "chars": 99713,
+    "file": "appendix001_01.md"
+   },
+   {
+    "slug": "appendix001_02",
+    "title": "Walking, Resting or Sitting Down, and Dancing Songs",
+    "chars": 21209,
+    "file": "appendix001_02.md"
+   },
+   {
+    "slug": "appendix001_03",
+    "title": "Peace Songs",
+    "chars": 19477,
+    "file": "appendix001_03.md"
+   },
+   {
+    "slug": "appendix001_04",
+    "title": "Funny Songs About Raven",
+    "chars": 18216,
+    "file": "appendix001_04.md"
+   },
+   {
+    "slug": "appendix001_05",
+    "title": "Songs for Children",
+    "chars": 12007,
+    "file": "appendix001_05.md"
+   },
+   {
+    "slug": "appendix001_06",
+    "title": "Shamans’ Songs",
+    "chars": 10895,
+    "file": "appendix001_06.md"
+   },
+   {
+    "slug": "appendix001_07",
+    "title": "Haida Mouth Songs, and Other Songs by Known Composers",
+    "chars": 104059,
+    "file": "appendix001_07.md"
+   },
+   {
+    "slug": "appendix001_08",
+    "title": "Foreign and Miscellaneous Songs",
+    "chars": 13588,
+    "file": "appendix001_08.md"
+   },
+   {
+    "slug": "index001",
+    "title": "Index of Yakutat Tape Recordings",
+    "chars": 11791,
+    "file": "index001.md"
+   },
+   {
+    "slug": "index002",
+    "title": "Index",
+    "chars": 113395,
+    "file": "index002.md"
+   },
+   {
+    "slug": "footnotes",
+    "title": "footnotes",
+    "chars": 1249,
+    "file": "footnotes.md"
+   }
+  ],
+  "total_chars": 579901
+ }
+}

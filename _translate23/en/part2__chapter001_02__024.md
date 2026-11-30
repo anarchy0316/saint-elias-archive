@@ -1,0 +1,47 @@
+At the preliminary parties before the potlatch the hosts usually scheduled a fancy performance. Thus, we see the Dry Bay Tł'Ukna
+x
+Adi in 1909 dressing their women in Japanese style, suggested by the Japanese sailors who had been wrecked at Dry Bay the year before (p. 645). It was probably on a similar occasion that the Sitka Kagwantan “adopted the Navy” and, in so doing, copied sailor clothes as potlatch regalia and displayed these for the first time. Unfortunately the informant's explanation of what occurred is not very clear:
+“See, American got that Eagle. That's Kagwantan. That's why we adopt that sailors. All sailors, Navy, our brothers…. When they had a party in Sitka, always put on sailors' clothes…. Kagwantan's children say ‘’isAni-hAs [your father's brothers] is coming' when the Navy comes…. When they have party over there [at Sitka], big potlatch, we used to use Navy clothes.”
+This costume was apparently first exhibited in Sitka (before 1899) when four female slaves were freed, and guests from four different “nations” (sibs) from Chilkat and other tribes were present. The Navy is called yAnwa, and Kagwantan woman are yAnwa-ca. The informant believed that this potlatch was given in 1904, but it was evidently much earlier, for at the 
+g
+anA
+x
+tedi potlatch at Chilkat in 1899, Swanton (1908, p. 440) reports that the Sitka Kagwantan were called “man-of-war's guests” (probably ‘man-of-war guests’). “The word for man-of-war, yê’nawâ, is simply a corruption of the English term.” This word seems to be applied particularly to Kagwantan women, yAnwa-ca, yEnwa-ca, or even wAnwa-ca, which makes it probable that the original display of Navy dress was by the women. In 1921, two young 
+g
+ałyI
+x
+-Kagwantan women at Yakutat whose ears were pierced at a potlatch (see below, p. 637), were garbed in “Navy dress, with middy blouse. It's popular in Sitka. All Kagwantan-cawAt [woman] is sailor. I think during the war in Sitka, Kagwantan adopted the Navy, and the women are wEnwa-ca.”
+While a number of “stunts” or displays of special costumes and dances were mentioned, it was usually impossible to determine whether they were staged by the hosts or by the guests, or whether they took place at the parties before or after the potlatch. Some may well have been offered by the hosts at the potlatch itself, as an exhibit of sib prerogatives or as an interlude from sorrow. Probably the assumption of a special costume or the performance of a special dramatic act, like the display of a crest, was first done by a group when they were hosts and, when thus validated, might be used again when they were guests.
+Other foreign costumes, like Athabaskan costume, or the wide-brimmed hats ornamented with beaded fringes which were “captured from the Russian Navy,” seem to have been free for any sib at Yakutat to adopt, for they were worn by Raven men and women at Sitka in 1904, and by Teqwedi men at Yakutat in 1916 (pls. 210–212, 214).
+Swanton (1908, p. 435; 1909, pp. 388–389) indicates that dramatic performances, some of which illustrated or symbolized sib crests, were given in connection with a potlatch, but he is never very explicit as to what might be staged by the hosts and what by the guests. Unfortunately the account which is most detailed refers to the “feast” which would be given when a pole or grave marker had been erected. This was evidently a minor one-evening ceremony for those who had worked on the grave, given either as a preliminary to a subsequent full-scale potlatch or as a substitute for it. The ceremony was described by Chief Katishan of Wrangell. During this feast, but before the guests were paid, the host's nephew staged a secret society performance, like those copied from the Tsimshian (and derived ultimately from the Kwakiutl). Some of these acts were imitations of animals. Performances of this sort were evidently rather common at Wrangell among the Southern Tlingit, but there was only one man at Sitka who had been initiated. There is no evidence that such southern secret society demonstrations were ever adopted at Yakutat as part of the ceremonies of the potlatch, although we cannot reject the possibility.
+What may have been originally a secret society stunt was used for a show in the ANB Hall in 1936. I have no record that it was ever used in a potlatch, although it was purchased some years ago in southeastern Alaska. It was a trick in which one man appeared to shoot another so that the blood spurted out. As explained by the principal performer:
+“We bought that trick from southeastern Alaska, with three songs to go with it. My uncles bought it from Peter SIkan (Raven). SIkan taught me alone. I inherit it. I am only one can use it. My partner [Willy Brown, deceased Kwac
+k
+qwan of Owl House] was afraid for me to shoot him, but he shoot me…. I open my shirt and the arrow is sticking in my skin. I hold it up and show it to the people.”
+At the hypothetical Wrangell ceremony, after the feasting but before the guests were paid, three shows were staged, the first by the hosts and the others by the two groups of guests. One of these (presumably that given by the hosts) featured the appearance of a masked man who was introduced as a dead uncle, come back to see the people after being “captured” by a 
+g
+UnaqAdét (wealth-bringing water monster), by a grizzly bear, or by a wolf—in this case all crests of the host's sib. “The persons with these masks on are all supposed to be y
+e
+ks (i.e., supernatural beings)” (Swanton, 1909, p. 389). Masked performances were apparently featured at Tlingit potlatches, for “Masks were used in the shows (
+y
+îkte
+y
+î’) which each clan gave at a potlatch, but were not valued as highly as the crest hats and canes” (Swanton, 1908, p. 436).
+Again, while I know that masked performances were given at Yakutat, I learned little about the details. The masks themselves have already been mentioned (p. 444). Apparently Ned Daknaqin, Teqwedi head of Drum House, wore the Eagle Mask, when he was host at a potlatch and paid the carver, B. A. Jack, head of the Kwac
+k
+qwan Owl House. He would seem to have been impersonating the crest bird of his sib or moiety. A photograph of a group of CAnkuqedi in ceremonial regalia, obviously posing as hosts for some kind of funeral celebration in Thunderbird House (1918 or 1921), include one CAnkuqedi woman wearing a mask (pl. 215). This she described as a “dancing mask” for an Athabaskan dance (
+g
+unana ł’e
+x
+E). The other mask like a human face was simply described as a “dancing mask” used by the Teqwedi (pl. 157), and the copper mask like a bear's face may not have come from Yakutat. On the basis of this slender information, we might hazard that masks were worn by the hosts at a potlatch or similar occasion. At Eyak potlatches, a man from each moiety wore a mask representing his moiety crest bird, Raven or Eagle (Birket-Smith and de Laguna, 1938, p. 172).
+Apparently some of the masks used for dances at Yakutat and Dry Bay represented spirits, and some dances were staged so that the body of the performer was hidden by a blanket with only his head visible. This is the way the hosts at Angoon may exhibit a prized crest hat. When this type of dancing was described to a Yakutat informant, she told me: “Lots of people dance that way, behind a blanket. I saw Teet Milton [Teqwedi, 1888–1920] with a mask dance behind a blanket. It was a yek [spirit] mask. I don’t know the name of the yek. At one potlatch someone danced a yek dance. He danced like a woman holding an eagle tail. The yek was…gu
+s
+dAkan cawu, ‘people [women] from behind the clouds.’” The dancer was Lituya Bay George, 
+x
+a
+t
+kA’ayi sib, (1854–1926), and the spirit was one that had belonged to an ancestor, probably his mother's father (see “Shamans,” p. 713), although I was unable to secure further details.
+On the whole there is the suggestion that these dramatic performances, masked dances, and stunts were given at Yakutat by the hosts at a potlatch, possibly during a preliminary feast when the guests were welcomed, or as part of the display of sib prerogatives and heirlooms during the potlatch proper, when the hosts sang and brought out the wealth they were to give away.
+Cries made both by hosts and guests at potlatch ceremonies imitated those of their totemic bird or animal, but nothing specific was learned as to when they were uttered. Possibly they might be given at any stage of the proceedings. Among the Eyak, the hosts made animal cries, Eagle, Raven, or Wolf, when they wanted their guests to dance (Birket-Smith and de Laguna, 1938, p. 172). We know of the southeastern Alaskan Tlingit that the cry of the sib animal or bird was uttered when the host chief appeared from a rear room of the house clad in his finest regalia at the beginning of the potlatch proper. This was the signal for sacrificing one or more slaves (Krause, 1956, p. 164). We also know that the “
+s
+a!” of a Raven, if uttered by a Raven host wearing an heirloom hat, could stop his guests from quarreling, and appropriate cries could be made by hosts of the opposite moiety under similar occasions. We may also surmise that animal cries might accompany animal impersonations.

@@ -1,0 +1,20 @@
+Personal names (sa; cf. Boas, 1917, p. 138, yÀ-sà ‘to name, to breathe‘) are an important aspect of one’s identity. Every individual has several: one or more “real names” “inherited from generation to generation” within the lineage and sib, perhaps a “pet name” used when he was a child, or a nickname coined for some personal peculiarity or idiosyncrasy, probably also a teknonymous name (referring to his child, or even inherited as a “real name”), and lastly a “big name” or “potlatch name” given or assumed at a potlatch. Some of the latter were rather like titles, since they were borne by the chiefs of lineage and sib; others were simply the honorable appellations of more humble persons. In addition, special symbolic titles were given to those who served as peace hostages, and special names (always those of their spirits?) were assumed by shamans. In ordinary conversation, parents might address their children by their “real names” or by pet names; small children in the same family or friends of the same age might call each other by their “real names” or by nicknames in informal talk; otherwise, kinship terms were more common and more polite. At potlatches, however, persons were announced or formally addressed by their “big names.”
+
+### “Real Names”
+
+“Real names,” as we have seen, indicate what spirit or spirits have been reincarnated in an individual. These names are given at birth and are normally inherited within the close maternal line. They can also pass from the father's father (or his siblings) to his son's children, since the latter are reckoned as close relatives, even though they may belong to another sib within the same moiety as the grandfather. It is rather doubtful, however, if such names would be further inherited within the grandchild's sib, since they belong properly to that of his parental grandfather. My records do show that some names are actually owned by two sibs, and informants interpret this as proof of the common origin of these sibs.
+I believe that a similar sharing of names may also result when a declining sib becomes allied to or identified with a stronger: when, for example, the Tła
+x
+ayik- Teqwedi became absorbed by the Teqwedi proper from southeastern Alaska, the latter also took over some of the names of the former. Whatever the process involved, such closely related sibs as the Tł'Ukna
+x
+Adi and the nearly extinct Tłukwa
+x
+Adi seem to possess a considerable stock of names in common, which probably explains the disagreements between informants in determining the sib affiliations of some individuals who bear these names. On the other hand, while the Sitka Kagwantan at Yakutat and the 
+s
+ałyi
+x
+-Kagwantan share some names, there is no such confusion over the sib affiliations of their bearers.
+The stock of names and titles belonging to the different sibs and lineages are said to be familiar to all properly informed persons, so that to hear the name of an individual is to know his sib and house, and often, too, his geographical origin, since lineage and family lines tend to be localized. The sex is also indicated by the name, although I was unable to discover any principle on which the distinction might be based, except when the name explicitly contains an element meaning ‘man‘ or ‘woman.’ A person’s name not only identifies him, but in so doing serves as a passport in a strange community, showing what rights he has in claiming kinship ties with the residents.
+Because names belong to house lines which, in turn, are of different social standing, and because names are, if feasible, kept within the immediate maternal line, it was probably possible in the old days to tell something of a person's social rank from his inherited birth name, quite apart from what would be indicated by his “big name.” Now that so many distinguished lines have become extinct and potlatching almost obsolete, many names that were formerly like titles to be assumed late in life at potlatches and implying, therefore, only the inheritance of prerogatives, not the reincarnation of a spirit, are now being given as “real names” to children of the present generation.
+
+### Naming the Child

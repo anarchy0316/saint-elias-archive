@@ -1,0 +1,11 @@
+The shaman's newly acquired powers could only be retained and strengthened by observance of a strict regimen. His life depended upon the exactness with which he “took care of himself.” With his life, too, were bound up the lives and welfare of all his sib. Paradoxically, it would seem that the acquisition of supernatural powers rendered him more susceptible to disaster through his own neglect, and also exposed him to the attacks of jealous colleagues. One would suppose that only a man or woman of considerable physical stamina and moral determination could endure the life to which the shaman was doomed.
+For example, before summoning his spirits to attempt any feat or any cure he had to fast and thirst, if possible for 8 days. He was often out in the woods, but whether in search of more tongues I do not know. There were only certain times when he could eat shellfish (see below), and he had to have his own dishes. His wife was also bound by dietary taboos. For long periods also, he had to remain sexually continent, and I believe that she had to remain chaste during the same time, although the wife of an ordinary man might sleep with her husband's unmarried younger brother or nephew.
+Several informants described these restrictions:
+“After he becomes shaman, they can’t eat just anything—nothing off the beach until maybe this month or next month [March or April], until Tł'EnA
+x
+-xídÀq łen duwugUt [’Property-Woman goes on the beach at low tide’]. [They] eat things off the beach at low tide, when Tł'EnA
+x
+xídÀq goes on the beach and is going to eat them. Then he [the shaman] can do it. Other times, he can’t.” The informant added that some people would not eat anything from the beach because they were afraid of being poor.
+Another person specified that all members of a doctor's family had to be careful of their diet. She was, I believe, thinking particularly of those who had come in contact with shamanistic powers and were to some degree acquiring them (see pp. 676–677). The exact details were perhaps peculiar to Dry Bay shamans.
+“That's why everyone of us descended from that ‘i
+x

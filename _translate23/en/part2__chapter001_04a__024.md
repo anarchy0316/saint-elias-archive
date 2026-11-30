@@ -1,0 +1,21 @@
+### A Missionary's Account of Yakutat Shamanism
+
+Albin Johnson (1924, pp. 43–45) has left a rather brief account of shamanism as it was practiced at Yakutat during his residence at the mission, 1889–1906. I have quoted his description of the shaman's appearance (p. 684). His account is entitled “An Evil Side.” Of the shamans (trollgubbarna, or schamän) he also writes:
+“The status they occupied among the people was egotistic, supercilious, self-important, hated, keeping the people in a certain fear and in the deepest darkness. One can say that they were the special representatives of Old Nick. If someone got sick, the shaman was sent for to investigate the cause of the illness. The sick person was placed on the floor on a skin or a blanket. The shaman appeared now wearing a blanket, with a long pole in his hand. He now started a dreadful scene with some sort of noisy hocus-pocus, running around the patient, shouting almost like the whistle of a steamship. Now and then some of the people were accused as being the cause of the sickness. One of them was therefore to be punished and tortured or killed. Anybody could be hit by such a judgment from the evil, mean shaman.
+“After such a ‘cure’ by the sorcerer, the condition of the sick person was supposed to improve, and if anyone got well—for it happens that sick people get better—the people would sink deeper into superstitution and darkness. And then the relatives of the sick person had to pay many blankets to the sorcerer.
+“Epidemics often ravaged the villages in Alaska. And as death took many people, the general situation was characterized by gloom and sorrow. Especially was this the case before the light of Christ had been able to enlighten the people. Before this, the people had to trust the sorcerers in their misery. They went around among the people and cut pieces off the clothes of the sick, which were tied on a long line, and with a rock as anchor, the shaman sunk it in the sea, and in this way the people thought that the sicknesses were kept at bay.
+“In connection with this I will narrate a true ‘troll’ story. When I and brother H [Hendrickson] once were out and set a special kind of fishing line in the bay, in order to catch halibut, a ‘troll’ line [i.e., a line with bits of patients' clothing attached] became entangled in our fishing line and we had to cut it away in order to free our line from sorcery, so we would have luck and, of course fish. We got a big laugh out of it, mingled with a prayer to God for light and salvation for these people. [Ibid., pp 43–45.]
+[Perhaps it was this method of cure that my informant (CW) was attempting to explain (see p. 708), or these may have been bits of clothing put into the water by a repentant witch (see pp. 730–731).
+Albin Johnson and his wife succeeded in converting one shaman. His name is not given. Could it have been Te
+s
+-’ic? (see p. 685).]
+“My dear spouse often used to visit the Tlingit people in the village. In a miserable hut she one day found an old sorcerer, sitting and warming himself beside a little fire. She started a conversation with the man, and spoke to him about the love of Jesus and asked him to come to our church, and further asked him to cut the long evil hair and to wash, and come to the mission where he would be given clean, proper clothes. Some days later the fellow really came, washed and with newly cut hair. This was almost more than Mrs. Johnson had dared to hope. But now he received a whole suit of clean, nice clothes. Later he also came to the church and heard God's word being preached.” [Ibid., p. 49].
+The only shaman mentioned by name was Dettion, who seems to have been an honored guest at the big funeral feast, also attended by the Teqwedi chief “Janaa-shoo' (Daqusetc, or Minaman), on Khantaak Island. Johnson did not remember the name of the dead man for whom the feast was being held. He had been an important personage, perhaps a Kwac
+s
+qwan chief. The shaman Dettion, as a guest, must have been Teqwedi or 
+s
+alyI
+x
+-Kagwantan.
+
+# THE SHAMANISTIC LEGACY

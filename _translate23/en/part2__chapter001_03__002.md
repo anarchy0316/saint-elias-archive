@@ -1,0 +1,14 @@
+# SURGICAL TECHNIQUES
+
+The shaman certainly had surgical skills. Thus, the shaman Te
+k
+-’ic lanced infected wounds or glands to let out the pus, and when a man was mauled by a bear, directed the women who were sewing up his wounds (pp. 709, 716–717). According to the Rev. Albin Johnson, the last was accomplished with ordinary black thread, and he seems to credit the man's recovery to the missionaries’ use of carbolic acid in the water with which the wounds were washed (p. 717)! At an earlier day, sinew thread would have been used.
+Salt water was used to wash and soak wounds, for there was virtue in sea water baths, apart from their role in hardening the young hunter. Such baths were physically and spiritually purifying, as well as curative (p. 516). Thus:
+“When my dad go on sea otter hunting—The man behind him, he put the loaded gun down in the boat, and it went off, and my father was shot in the hip. They brought him home, and when he's getting healed they put him in salt water. After he got bit up by a bear, treat him the same way. Salt water is like medicine.”
+Salt water, taken internally, was also cleansing.
+Severe burns were effectively treated. For example, when the first mission building was destroyed by fire and the Reverend Hendrickson was injured trying to rescue the furnishings, his cure was undertaken by the native women, according to my informant (MJ). They opened and drained the blisters on his face and arms, and greased the burned flesh with fresh seal oil. Parties of young people had been sent out to gather small chitons at low tide. The black skins from these were peeled off and used to cover the raw flesh, until the blisters dried and new skin had grown again. Extra chiton skins to renew the dressings were kept spread out on pieces of wrapping paper, and additional live chitons were at hand in a water bucket. The patient is said to have recovered completely, and the same cure was also employed in another serious case (SJ).
+I might also mention that urine was said to be a good eyewash (MJ). It was, of course, used as soap to wash the person both for physical and spiritual cleanliness, and it served further as a prophylaxis against contamination by Land Otter Men (p. 747). According to Swanton (1908, p. 447) one drank one's own urine before taking 'syphilis medicine,’ and it was also effectively employed in connection with ‘grabbing medicine’ when hunting sea otter (see below, p. 661). Perhaps the belief in the medicinal effectiveness of human urine was based upon its obvious cleansing properties and upon its supposed virtue in overcoming evil spirits and animal souls.
+
+# MEDICINAL PLANTS
+
+### Medicines for External Use

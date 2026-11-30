@@ -1,0 +1,18 @@
+[The following version of the story of KAka' (see Krause, 1956, p. 197, and Swanton, 1909, Tale 5, and Tale 31, pp. 87–88) was told by MJ, August 24, 1952. It has been slightly edited to bring some explanatory remarks into proper context. The story was told to illustrate the activities of land otters and Land Otter Men.]
+There was a woman who put land otter tail sinew in her husband's ear. His name was QàkÁ, ‘Man on Top.’…I hear people talk about it. I read about the rock in the “Sportsman Magazine.” It happened lately in Sitka….
+That lady is crooked. She wants to get rid of her husband…. That woman wants to get rid of him so she can have a young husband. He's not so old but she's tired of him…. The woman went to work. She is jealous because her husband is going around with another woman. She got the cord from a kucda [land otter] tail. By fooling around like man and wife, his head was on her lap. She put it in his ear [in the hole for an ear ornament?].
+So the kucda took him away, captured him. After they find it out, they have a feast over him [i.e., his relatives gave a potlatch for him]. He was rich man's nephew. He disappeared for months. They got a search warrant. Parties is sending all over [looking for him].
+Finally he find himself. They go under tree roots, way deep. Three rock points under there. He thought they were the roots of trees, [but] they go under the points. [That is, the land otters dragged him under three rocky points near Sitka.]
+They took him way, way out. Finally he knows it isn’t his home. But everything looks like his home. His father's servant [a Land Otter Man in disguise] came and got him and take him “home.” He's with kucda because he got that kucda tail sinew in his ear. He thought their burrow was his own home.
+One afternoon all the kucda went out hunting, and the old lady in the corner whisper to him, “Come here. I’m going to tell you something. You’re my nephew. I got captured years ago.” Her hands look terrible. She's hairy all over but her face. “I’m going to put you wise to it, to what happen.”
+He [she] took that thread from his ear and he came to. He's married to a young girl, too [a young Land Otter Woman]. He sober up. He get uneasy, cranky, get so mean. He wants to go home. Anything they try to feed him—it looks like they try to feed him with good food—but it's only codfish head and bones to pick at.
+His mouth is all disfigured, filled with codfish bones. He always hides his face behind his hands. [The narrator held one hand above the other to cover her face.] His mouth is disfigured [gesture of pulling out the lips] from eating codfish bones and from eating that raw stuff kucda eats.
+And he gets uneasy and knows they caught him. And finally he tells his [Land Otter] wife: “You tell your people to return me, or I’ll kill all of them!” But he can’t. He's got no feeling in his body as soon as he lifts his arms.
+The head of kucda gets all his wife's brothers. His wife's brothers get their canoe together. He [QàkÁ] gets an order not to look up. He's got his face covered up not to see what kucda are doing. He's in the canoe, and his wife's brothers are paddling. Before the daylight they travel with him. So he knows. They sleep in the daytime, just travel in the nighttime. 'At skAnE! [’Horrors!’] They travel and build fire and camp like. Lunch is nothing but codfish bones.
+Well, he knows that he was near to his home, Sitka….
+They claim he belongs to ‘i
+x
+
+t
+'s nephew [was a shaman's nephew]. ‘I
+x

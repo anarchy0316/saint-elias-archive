@@ -1,0 +1,3 @@
+# BEGINNING THE POTLATCH
+
+### Preparations

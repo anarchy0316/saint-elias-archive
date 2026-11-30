@@ -1,0 +1,14 @@
+### The Peace Ceremony: Naming and Dressing the ‘Deer’
+
+The first day that the hostages were taken was usually quiet, while the ceremonial dancing began the evening of the next day. At least this was apparently the program at Dry Bay in 1902, since the hostages had been seized late in the day.
+“[That evening] they just sit down. Everybody sits with him [the kuwakan]. Big house, you know…. Just like a party. Everybody doing something over there. Just that kuwakan sitting over there. All those people working. [He was sitting] de
+y
+ikA [back wall opposite the door]. There's something underneath him—blankets, good blankets. They sit down.”
+The composer of the special song to which the hostage would dance would rehearse it in his mind. The next morning he sang it to all his people so that they could learn it. The hostage or hostages sat silently while their captors rehearsed the song. It was at this time also that the people announced the new peace names for the ‘deer.’
+A Yakutat informant, however, reported a somewhat different schedule. “Peace-makers used to sing early in the morning before the crew [their captors]. Then they would sleep till they get something to eat. Each had a lady of the opposite tribe to take care of them.” (MJ)
+Everyone agreed on the importance of the new peace names given to the hostages by their captor-hosts. In some cases the name became so closely associated with the individual that he was known by this instead of by his ordinary birth name or his honorific potlatch name. The song to which he or she was to dance for the 8 critical nights of the ceremony also became known as “his” or “her song,” and the words either specifically mentioned the peace name or alluded to it. Such a song would be sung again, “when it comes to potlatching.”
+If the hostage were of rank, it was not unusual for him to be given up to three “kuwakan names,” each of which would be featured in a separate song. I suspect, but cannot be sure, that this multiple naming was a device employed when only one peace hostage was taken from each side instead of four. When several ‘deer’ are taken, each seems to receive only one name. Unfortunately, I do not know whether there is also a separate song for each, but assume that this is likely.
+Kuwakan names are said to be derived from some crest or valued possession belonging to the donors, or may symbolize something suggestive of good will, even though the association may seem to us rather farfetched. Thus, the Kwac
+s
+qwan have used as sources of names their crests, the Moon (dIs kuwakan), the White Raven (yeł tłed; p. 457), as well as Mount Saint Elias (ca kuwakan) and Glacier Point below it (sI
+t

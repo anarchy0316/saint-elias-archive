@@ -1,0 +1,19 @@
+Man's body is, in essence, the covering of the spirit or “soul” which the latter leaves behind permanently in death and may leave temporarily in coma. We do not know exactly what occurs in sleep, since information is equivocal.
+There is no simple word for the body as a whole. Rather, one calls one's body as ‘me around blanket’(?), or ‘my surrounding flesh’(?) (’a
+x
+ da tł'íyI).1 The terms for ‘flesh’ and ‘blanket’ are phonetically so similar that I could not be sure of distinguishing them. In myth, furthermore, the bodies of the animals are the fur blankets they wore in their earlier human form. Another term for ‘my body’ is ‘my outer side’ (’a
+x
+ da), as in the expression ‘my body twitches’ (’a
+x
+ da łI-hAtc). This word is comparable to the term for the bark on a tree, or ‘covering of a tree’ (’as da
+y
+i).2 There are also separate terms for corpse, hide taken from the carcass, and for bark of various kinds when stripped from the trees.
+When asked about the body, one informant explained: “The Bible says our spirit house is our body. That's the way my mother's grandfather's brother says: That's a house he wants to go in.” This is a reference to the experience of łxakunik who “died” when a little boy but returned from the Land of the Dead. At first he was unable to reenter his body. “Then he gives up. He stand in a corner,” that is, outside the corner of his “house” or body. And then suddenly he found himself inside, and so came back to life. The symbolism is a double one, for the “corner of the house” also represented the special opening made in the corner of the house through which the corpse is carried out, in order not to use the door. (See the Story of łxakunik, pp. 775–776.)
+The same informant used a similar metaphor in telling about a fainting spell:
+“My daughter, L-, is unconscience all night. She tell me [when later describing her experience] they [she?] open a window in the place. That's their body. That's the way the body looks to the spirit. Our spirit's house is body, like Bible tells us…. The body is the house of the spirit. L—[in her coma] opens that window. ‘Nobody inside our house,' she says. She can’t open the window [i.e., far enough to enter]. After a while she gives up. She stand in the corner,” and thereby reentered her body and returned to consciousness. A few months later she died.
+The metaphor of the house was also applied to the shaman's body when it was entered by his familiar spirit (yek):
+“Some people say it's just like looking through that window, how you can't see very good out of it. Sometimes that's the way you see. He can't see either. He says, “Ucke—I wonder.' He's not sure inside…. The yek speaks in him.”
+The shaman's own “soul” may also leave his body and journey to far places. He “comes alive again” when his “soul” returns, and he then reports what he has seen (pp. 703–704). Yet his body, too, is involved in some way, for the Yakutat shaman and his wife whose “souls” visited the land of the Tsimshian were clutching Tsimshian berries in their hands when they returned to life (p. 711). Sometimes the temporary “death” of the shaman marks his initial acquisition of power(p. 713).
+The living body itself could suffer transformations during some supernatural adventures, as when the captive of the Land Otter Men sees fur growing on his skin and his nails turning into animal claws (p. 748). The witch, too, may assume animal form (pp. 731–732), just as in myth time animals could doff and resume their hairy “blankets.” The witch's body also had the extraordinary ability to move in a flash or to change in size (p. 731). Conversely, wounds or mutilations of the body in life, or the rotting of the corpse, may be reflected in the appearance of the ghost or of the new body entered by the reincarnated soul.
+
+### Sleep and Dreams

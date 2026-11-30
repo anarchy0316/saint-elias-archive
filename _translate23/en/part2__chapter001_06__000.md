@@ -1,0 +1,8 @@
+Under Mount Saint Elias: The History and Culture of the Yakutat Tlingit
+
+# The Tlingit Individual
+
+For the Tlingit, the individual person is apparently conceived as made of or having three aspects: the body; a virtually sexless, immortal spirit or soul which is reincarnated in a series of bodies, yet leaves behind some ghostly essence with the corpse; and the name or names which indicate and also establish personal identity.99
+This identity involves membership in lineage and sib, by virtue of which the individual is allied through totemic “kinship” bonds with animals, birds, and fish. The role he plays as a person is determined by all of these factors, including his social status which is in part controlled by his own acts. The exact nature of these different aspects of the person have probably never been clearly conceptualized by the Tlingit themselves, and the relationships between them never consistently formulated. Today, of course, it is exceedingly difficult to recover aboriginal notions uncontaminated by Christian doctrine or Western science, and if I appear to draw too heavily upon mythological examples and linguistic expressions in attempting to elucidate native ideas, it is because my most thoughtful informants themselves cited such material in answer to philosophical questions, and because traditional myth and legend have actually colored the personal experiences of many still living.
+
+# THE BODY

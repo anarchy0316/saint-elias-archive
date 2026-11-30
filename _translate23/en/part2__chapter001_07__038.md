@@ -1,0 +1,16 @@
+All living things had souls or indwelling anthropomorphic spirits. Those of animals, birds, and fish were the most important to the Tlingit and beliefs about them are discussed in the following sections. It will be sufficient here to mention the souls of trees and bushes.
+When questioned about the souls of trees, a woman said:
+“If you dream about them, that's lucky, they says. It's just like a human being, they says, that ‘as qwani [’tree inhabitants-of’]. But I don’t know. That's why in olden times they don’t fooling around trees.”
+“But they have to cut trees,” I objected.
+“They don’t hurt them—just when they’re going to use it for wood…. No, they don’t talk to them. They just cut it, you know, if they need it.”
+Her son, however, said that people formerly spoke to the tree that they were cutting down for a canoe:
+“That's mostly wishes, just wishing all the time. I don’t know just what they say. When they cut into that center of the core, they take that one out, and they wish on it. They wish. I guess those people, they don’t just go along the shore; they used to go miles and miles out in the ocean,” implying that seaworthy canoes were necessary, although he could not tell whether the maker specifically wished for a safe canoe.
+Swanton (1908, p. 454) reports that the Tlingit would tell the tree they were chopping down that it was to fall on the black bear skins which they had placed for it, even though they had put nothing on the ground. Emmons (MS.) reports that before trees were cut down for a house, a fire was lit nearby and oil or other food thrown on it as an offering to the tree spirits. Eagle down was scattered as a sign of peace so that the trees in falling would not injure their fellows. When logs were brought to the site of the house, the future owner again put food into the fire to feed the tree spirits at the same time that he feasted those who had worked for him.
+Bushes, too, had souls. Thus, when a hunter finds a bear's den he should bribe the nearby bushes with bits pulled from his clothing and ask them not to warn the bear (p. 364). A person who has been bewitched and is being forced to aid a witch may escape by confessing to the “bushes, stumps, trees” (p. 735).
+Some of the most powerful medicinal plants, perhaps originally all of them, had to be addressed when gathered. Payment was put in the place from which their roots had been dug and they were asked to cure the patient (p. 657). While the devilclub had many medicinal and magical virtues (p. 658), its bushes were, however, supposed to gloat over the miseries of those whom they had pricked:
+“When people coming in from hunting, and get those thorns on them, they always say these devilclubs say, ‘Gee, his bone joint I clubbed! Maybe he's already laying down sick.’ When they see those thorns and they hurt so much [that is what people believe the devilclubs are saying]. When you’re out in the woods, you’re cold and numb and you never feel it, but when you come home you feel it. They say that's what the devilclubs are saying.”
+The devilclub was believed to be effective protection against epidemics: Disease Spirits also fear its sharp spines.
+
+# THE WORLD OF ANIMALS
+
+### Animal Souls

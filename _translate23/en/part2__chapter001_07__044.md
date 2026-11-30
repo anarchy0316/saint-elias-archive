@@ -1,0 +1,21 @@
+### Dogs
+
+Dogs occupy a peculiar position in the animal world, being aboriginally the only domesticated species known to the Tlingit. They were given personal names, often those which their owners might have given to their children, the names belonging to the sib from which the owner might have chosen a wife (p. 785). Other dogs’ names seem to have been made up specifically for them.15 The hunter prepared his dogs with hunting magic, just as he might have prepared his own sons or nephews (p. 363). While dogs were often regarded with considerable affection and pride, and bitterly mourned when dead, the treatment of dogs in the old days was very casual. Thus, they usually had to do a good deal of scavenging for themselves (Topham, quoted p. 195), and at times might be abandoned to fend for themselves when their owners deserted the village for the various hunting and fishing camps (see Lieutenant Puget's observations in 1794, quoted p. 155). My informants were fond of telling about the cleverness of their dogs, even when this involved the stealing of whole pots of stew.
+There seem to have been few taboos to prevent dogs from eating animal bones, except that they were not allowed to gnaw the “tail parts” of seals or foxes, since it was forbidden for them, as for people, to “pull the bones out of the tail” (MJ). Conversely, there was no food that was supposed to be especially suitable for dogs. “Dogs themselves know what they should eat and what they should not eat” (MJ).
+The dog was not only a valued hunting companion but a protection against Land Otter Men (pp. 746, 755). Perhaps because the dog was never fooled by these creatures, no matter what shape they assumed, that made the Dog Spirit (ketł qu yek) an appropriate one to assist the shaman in the detection of witches (pp. 696, 702, 732, 736).
+There is, moreover, a taboo against killing a dog. At Yakutat, as in southeastern Alaska, if one kills a dog one will lose a close relative, or one's own life, in the same manner, or “always have bad luck.” The natives, therefore, try to pursuade some foreigner who does not share this belief to shoot unwanted animals. There is, as we have seen from Harrington's notes, an indication that the souls or spirits of dogs go to Dog Heaven, along with the souls of the wicked.
+People were afraid to have near them the body of a dead dog, for its carcass, pelt, and paw, were the diabolical paraphernalia of the witch (pp. 734, 740), used in much the same way that he might employ a human corpse or human bones. I have suggested that some of these associations have been transferred from the dog to the cat and pig (pp. 734, 759) probably because these animals, also, are domesticated.
+There were, however, occasions on which it might be necessary to kill a dog to avoid a worse misfortune. When the animal begins to speak like a human being, prophesying a death in his master's family, or when the dog begins to walk on his hind legs like a man, the only way to save the lives of those who are doomed is to kill the unnatural animal. A Dry Bay woman gave the following account:
+“When they talking to you, that's the time they kill it [the dog]. Sometimes they talking to you just like Tlingit, you know. ‘WasawÉ gusu?’ they always say.
+“See, that young man, HS's younger brother, CAyet (’Pillow’)—They play around outside in the dark—moonlight. That dog is sitting over there. It says, ‘Go on home now! (nełdé niyAde) [’into-the-house go-ye!’]. Go home now!’ That's the way that dog says. Next day he shot himself, that man…. Nice-looking, that boy!
+“It's no good, when they walk, too, like that [on their hind legs]. That's when everybody's going to die off from the place. That's when they go like that.
+“We had a big dog, gray, a kind of gray. We go outside, my aunt and I, as soon as we see that ‘man’ walking—about that high [gesture of 4
+½
+ feet]. That dog—that's a dog!
+“See, that Dry Bay, nobody's over there [now]. They all die off.
+“That's bad luck, they says. This time White people teach them [otherwise?]. Sometimes it's just like talking…. If they do wrong like that, talking to somebody or walking around, they kill it.
+“But my father doesn’t like that his dog to kill it. He don’t believe it. My grandfather told my father to kill that dog. No, he wouldn’t do it.”
+
+# CONCLUSION: THE ORDERING OF THE WORLD
+
+### Totemism

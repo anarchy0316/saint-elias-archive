@@ -1,0 +1,20 @@
+The Yakutat Tlingit also played the Hand Game. Although I did not learn its specific name, Swanton (1908, p. 44) reports that it was called nah
+e
+′n, after one of the two sticks which are used. Nah
+e
+′n is plain; na
+g
+a’n, the other, is marked. The game is played by two teams, although according to Swanton only one man in each manipulates the sticks or tries to guess in which hand his opponent has hidden the marked one. A correct guess means gaining one counter, a mistake means losing one. All the counters must be taken in order to win the game and all that has been wagered. The stakes are apparently very high, but Swanton does not make clear whether each member of a team bets against his personal opposite. It is possible that this was the game seen by Suría at Yakutat and not the Stick Drawing Game, as suggested above.
+A Yakutat informant said that when he was a boy the “Washington Indias” or “Flatheads” used to come to Yakutat in a schooner to hunt sea otter (p. 352). In addition to dancing “against each other,” these strangers and the local Indians used to play the “stick game.” They gambled blankets and ammunition. The last was not cartridges, but powder and shot and caps with which they filled their own shells by hand. One of the two sticks used in the game had a red line around it, and the other was plain. The players danced and sang, while they apparently passed the sticks from hand to hand. (He did not make clear whether the leader exchanged the sticks between his own hands—the usual method—or whether the sticks were passed along the line of players on his team.) No further details the game were given.
+All the Indians knew this game, my informant said. Once the Yakutat and “Cordova People” (Eyak) bet against each other in a game on Kayak Island. In the old days a wealthy man might wager two slaves on one play. It might take a poor man 10 years to save enough for one slave—or 20 years—or never. Yet a wealthy man might bet two at one time.
+Culin (1907, pp. 287–289, figs. 371, 372) describes and illustrates several pieces for the Tlingit Hand Game.
+
+### Chair Dice
+
+A gambling game (
+k
+it
+c
+u) is played with a single die carved to represent a chair or a swimming bird (fig. 62). According to Swanton (1908, p. 445), the name ‘buttocks-shape’ (k!Îtc!u‘) is suggested by the curve of the piece. It is flat on two sides, and has four edges. Two persons play against each other, using 20 sticks as counters, each having a pile of 10 in front of him at the start of the game. (When Jack Reed made me a set, he made 20 pencil-shaped sticks like those for the Stick Tossing Game, see below, and 3 extra, in case some were lost.) To play, one person takes the die by the “back” of the “chair” (or the “beak” of the “bird”) between thumb and forefinger, and flips it over the back of his hand with a snap of the wrist. It counts 2 points if the “chair” lands sitting up on the shortest edge (qicqak); 1 point if it lands on one of the other three edges; and 0 if it falls flat on either side. As he scores, the player takes 1 or 2 counters from his opponent’s pile and adds them to his own. If the die falls flat on either side, the player misses his turn, which passes to his opponent. Winning involves taking all the counters. (JR)
+This game is essentially like that described by Culin (1907, pp. 130–131, figs. 138, 139) for the Tlingit, except that the latter specified that the die was thrown onto a mat of heavy skin, carved with a crest design.
+When Minnie Johnson and a friend played with Dr. McClellan and myself, they adopted different methods of scoring. All of the counters were put in the middle, from which each drew when she scored. The sides of the die counted zero as before, the longest side (“back of the chair”) counted 1, the curved edge (“seat”) 3, the shorter straight edge (“front”) 4, and the shortest edge (“bottom”) was said to “win the game” (fig. 62). I believe that our friends were following the method of scoring used by the Eyak, in which the edges count 1, 2, 3, and 4, in inverse proportion to their length, while both sides count zero (Birket-Smith and de Laguna, 1938, p. 241).

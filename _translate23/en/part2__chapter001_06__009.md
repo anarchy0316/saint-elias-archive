@@ -1,0 +1,17 @@
+### The Tree of Life
+
+The individual's life as a whole is symbolized by a tree in magical ritual, although the tree is neither called his life nor apparently considered as an external receptacle for his spirit or vital force.
+We have already seen how the baby's diaper moss is carefully carried “way back,” that is, safely back from the water or from the village, and buried in the earth “under an old rotten fallen tree” or “an old stump,” the enduring remains of a long-lived tree. Here, too, are buried the dishes used by the adolescent girl, the ashes of the clothes she has worn and the stone from the beach with which she rubbed her mouth during the first fateful days of her confinement. To insure continence in old age she has also defecated and urinated during that period on old, soft, rotten wood. Again, as a widow, her mouth-rubbing stone and some of her hair are put under a stump, and her rope belt is slipped over it. All these acts preserve the life of the baby, the girl, and widow, as well as those of her relatives and future husband (pp. 504, 520, 521, 522, 528, 538). The stone and string used by the peace hostage are also put under or on a stump (p. 598).
+Just as the growth of the little girl's hair and of the girl herself are promoted when her hair with its heavy beaded ornament swings like the swaying of vigorous young saplings and bushes in the wind, so some of the shorn locks of the widow are put on bushes or in the cleft shoot of a bush so that her hair will grow again quickly and her people will live long (pp. 446, 537). If part of what one eats is put into the split branch of an alder(?) or elderberry(?) bush, this will prevent greediness (p. 815). If the adolescent girl picks berries she will get a shaky head in old age, “because the wind blows the bushes” (p. 522).
+In these last two instances, as in the use of rotten wood in the girl's privy, we see that the tree or bush influences not simply the length of life but character and well being. One wonders whether there can be any further significance in the fact that the most famous men to visit the Land of the Dead and to be reborn (see pp. 767, 774) were called “Center of the Tree” and “Near the Spruce Branch.”
+As we shall see (p. 766), when one has once been in danger of drowning, one's life is forfeit to the water, so that there will be a fatal repetition of the “same trouble” if ritual precautions are not taken. These also involved the symbolism of the tree and would insure a long life. As soon as the person was pulled from the water or managed to reach safety through his own efforts, all the wet clothing, a lock cut from his hair, the towel or grass (or whatever had been used to dry his body) were all taken way back and tied securely to an old tree, while the rescued person uttered the wish: “Let me be old (yEn
+x
+ati
+g
+Ata can). Don't drown again!” In the case of a child, the mother (or any other person), could tie up the clothing and make the wish for him. If this is done, “he don't trouble same thing—he
+x
+wa…. Don‘t do it like that—same thing again, he’s died.” These precautions had been effectively taken for one informant when she was a little girl.
+
+# AFTERLIFE AND THE SPIRIT
+
+### The “Soul” and the “Ghost”
